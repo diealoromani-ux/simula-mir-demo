@@ -3,7 +3,7 @@ import {
   DEMO_QUESTION_BANK,
   getDemoMultiSpecialtyQuestions,
   getDemoQuestions,
-} from './data/demoQuestionBank.ts';
+} from './data/demoQuestionBank.js';
 
 /**
  * Public demo bank.
