@@ -1,0 +1,8 @@
+{
+  "name": "Step 2 CS Question Generator",
+  "description": "An application to generate NBME-style, 'one best answer' multiple-choice questions for Step 2 Clinical Skills, covering specialties like internal medicine, gynecology, pediatrics, and surgery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

@@ -1,0 +1,127 @@
+@import "tailwindcss";
+
+@theme {
+  --font-barbie: "Pacifico", cursive;
+  --font-serif-elegant: "Lora", Georgia, serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-sans: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "IBM Plex Mono", monospace;
+  --color-brand-blue: #ec4899;
+  --color-brand-blue-light: #fce7f3;
+  --color-brand-gray: #fdf8fb;
+  --color-brand-text: #1e293b;
+}
+
+:root,
+[data-theme="rosado"] {
+  --app-bg: #fdf8fb;
+  --logo-shadow: 1px 1px 0px #fbcfe8, 0px 2px 6px rgba(236, 72, 153, 0.18);
+  --color-pink-50: #fdf2f8;
+  --color-pink-100: #fce7f3;
+  --color-pink-200: #fbcfe8;
+  --color-pink-300: #f9a8d4;
+  --color-pink-400: #f472b6;
+  --color-pink-500: #ec4899;
+  --color-pink-600: #db2777;
+  --color-pink-700: #be185d;
+  --color-pink-800: #9d174d;
+  --color-pink-900: #831843;
+  --color-pink-950: #500724;
+  --color-brand-blue: #ec4899;
+  --color-brand-blue-light: #fce7f3;
+  --color-brand-gray: #fdf8fb;
+}
+
+[data-theme="lila"] {
+  --app-bg: #faf7ff;
+  --logo-shadow: 1px 1px 0px #ddd6fe, 0px 2px 6px rgba(139, 92, 246, 0.22);
+  --color-pink-50: #f5f3ff;
+  --color-pink-100: #ede9fe;
+  --color-pink-200: #ddd6fe;
+  --color-pink-300: #c4b5fd;
+  --color-pink-400: #a78bfa;
+  --color-pink-500: #8b5cf6;
+  --color-pink-600: #7c3aed;
+  --color-pink-700: #6d28d9;
+  --color-pink-800: #5b21b6;
+  --color-pink-900: #4c1d95;
+  --color-pink-950: #2e1065;
+  --color-brand-blue: #8b5cf6;
+  --color-brand-blue-light: #ede9fe;
+  --color-brand-gray: #faf7ff;
+}
+
+[data-theme="negro"] {
+  --app-bg: #f4f4f5;
+  --logo-shadow: 1px 1px 0px #d4d4d8, 0px 2px 6px rgba(24, 24, 27, 0.2);
+  --color-pink-50: #f4f4f5;
+  --color-pink-100: #e4e4e7;
+  --color-pink-200: #d4d4d8;
+  --color-pink-300: #a1a1aa;
+  --color-pink-400: #52525b;
+  --color-pink-500: #27272a;
+  --color-pink-600: #18181b;
+  --color-pink-700: #18181b;
+  --color-pink-800: #09090b;
+  --color-pink-900: #09090b;
+  --color-pink-950: #09090b;
+  --color-brand-blue: #18181b;
+  --color-brand-blue-light: #e4e4e7;
+  --color-brand-gray: #f4f4f5;
+}
+
+[data-theme="navy"] {
+  --app-bg: #f3f7fc;
+  --logo-shadow: 1px 1px 0px #bfdbfe, 0px 2px 6px rgba(30, 58, 138, 0.22);
+  --color-pink-50: #eff6ff;
+  --color-pink-100: #dbeafe;
+  --color-pink-200: #bfdbfe;
+  --color-pink-300: #93c5fd;
+  --color-pink-400: #3b82f6;
+  --color-pink-500: #1d4ed8;
+  --color-pink-600: #1e40af;
+  --color-pink-700: #1e3a8a;
+  --color-pink-800: #1e3a8a;
+  --color-pink-900: #172554;
+  --color-pink-950: #0f172a;
+  --color-brand-blue: #1e3a8a;
+  --color-brand-blue-light: #dbeafe;
+  --color-brand-gray: #f3f7fc;
+}
+
+body {
+  font-family: var(--font-serif-elegant);
+  background-color: var(--app-bg);
+  color: #1e293b;
+  transition: background-color 0.2s ease;
+}
+
+.app-surface-bg {
+  background-color: var(--app-bg);
+  transition: background-color 0.2s ease;
+}
+
+.logo-simula-mir {
+  text-shadow: var(--logo-shadow);
+}
+
+.font-barbie {
+  font-family: var(--font-barbie);
+}
+
+.font-elegant {
+  font-family: var(--font-serif-elegant);
+}
+
+.font-ui {
+  font-family: var(--font-display);
+}
+
+/* Hide scrollbars cleanly */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
